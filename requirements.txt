@@ -1,0 +1,4 @@
+flask
+yt-dlp
+spotdl
+gallery-dl
